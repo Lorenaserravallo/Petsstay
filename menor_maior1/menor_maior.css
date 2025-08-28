@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-family:'Montserrat', sans-serif;
+    font-weight: 500;
+    
+}
+
+.body1{
+    background-color:white ;
+    color: #785D4E;
+    
+}
+
+a{
+    text-decoration: none;
+
+}
+
+header{
+    position:absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 50px;
+    display: flex;
+   
+    align-items: center;
+    background-color: white ;
+    
+}
+
+img{
+width: 200px;
+}
+
+
+.cabecalho{ 
+    font-size: 18px;
+    color: #785D4E;
+    font-weight: 600;
+    margin-left: 40px;
+    text-decoration: none;
+    position: right;
+    text-align: right;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.cabecalho:hover{
+color: #B27359;
+ }
+
+.logo{
+    margin-right: 150px;
+}
+
+.icon-user{
+    width: 150px;
+    margin-left: 150px;
+}
+
+
+
+
+
+
+.imagem_inicial{
+    text-align: center;
+}
+
+.imagem_inicio{
+   width:95%;
+}
+
+.btn2{
+    padding: 5px ;
+    text-align: center;
+}
+
+
+.filtro-abc:hover{
+    transform: translateY(-7px);
+    transition: all ease-in 0.3s;
+}
+.filtro-abc{
+width: 290px;
+}
+
+
+.filtro-zs:hover{
+    transform: translateY(-7px);
+    transition: all ease-in 0.3s;
+}
+.filtro-zs{
+    width: 260px;
+}
+
+
+.filtro-zl:hover{
+    transform: translateY(-7px);
+    transition: all ease-in 0.3s;
+}
+.filtro-zl{
+    width: 280px;
+}
+
+.filtro-menor:hover{
+    transform: translateY(-7px);
+    transition: all ease-in 0.3s;
+}
+.filtro-menor{
+    width: 350px;
+}
+
+.imagem2{
+    text-align: center;
+}
+
+.imagem_secundaria{
+    width: 80%;
+}
+
+
+
+
+
+
+
+.nossoshoteis{
+    text-align: center;
+    color: #845435;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+}
+
+.nossoshoteis span{
+    color: #B27359;
+}
+
+.parte1{
+    display: flex;
+    justify-content:center;
+    padding-left: 80px;
+    padding-right: 80px;
+    }
+    
+    .parte2{
+        display: flex;
+        justify-content: center;
+        padding-left: 80px;
+         padding-right: 80px;
+    }
+
+    .parte3{
+        display: flex;
+        justify-content: center;
+        padding-left: 80px;
+         padding-right: 80px;
+    }
+
+    .parte4{
+        display: flex;
+        justify-content: center;
+        padding-left: 80px;
+         padding-right: 80px;
+    }
+
+    .parte5{
+        display: flex;
+        justify-content: center;
+        padding-left: 80px;
+         padding-right: 80px;
+    }
+
+    .parte6{
+        display: flex;
+        justify-content: center;
+        padding-left: 80px;
+         padding-right: 80px;
+    }
+
+    .parte7{
+        display: flex;
+        justify-content: center;
+        padding-left: 80px;
+         padding-right: 80px;
+    }
+    
+    .espaço:hover{
+        transform: translateY(-7px);
+        transition: all ease-in 0.3s;
+        }
+    
+    .espaço{
+        margin: 20px;
+        background-color: #E8D3B6;
+        width: 400px;
+        height: 420px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;;
+    }
+    
+    .espaço>h1{
+        font-size:23px;
+        padding-top: 10px;
+        color:#5a2727;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 800;
+        text-align: left;
+        padding-left: 35px;
+        line-height: 2px;
+        padding-bottom: 10px;
+    }
+    
+    .espaço>p{
+        font-size: 20px;
+        padding: 20px 20px;
+        text-align: left;
+        color: #845435;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 600;
+        padding-left: 35px;
+       padding-top: 10px;
+    }
+    
+    .botao{
+        font-size: 17px;
+        padding: 10px 50px;
+        border: none;
+        background-color: #5a2727;
+        color: #E8D3B6;
+        border-radius: 10px;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+    }
+    
+    .botao:hover{
+        color: #947456;
+    }
+    
+    
+    .espaço>img{
+        width: 100%;
+        border-top-left-radius: 10px;
+        border-top-right-radius:10px ;
+    }
+    
+    .estrelas{
+        text-align: left;
+        padding-left: 36px;
+    }
+
+
+
+
+
+        .rodape{
+            padding: 20px;
+             border-top: 0.4px solid #5A3527;
+             text-align: center;
+             width: 100%;
+             background-color: white;
+             display: flex;
+             justify-content: space-around;
+             padding-right: 50px;
+           }
+           
+        .rodape-infos{
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+            color: #845435;
+        }
+        
+        .suporte{
+            width: 20%;
+            height: 20%;
+        }
+        
+        .cor{
+            color:#845435;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 16px;
+            text-decoration: none;
+        }
+        
+        .cor:hover{
+            color: #B27359;
+        }
+        
+        .rodape1{
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 16px;
+        }
+        

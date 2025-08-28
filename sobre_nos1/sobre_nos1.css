@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-family:'Montserrat', sans-serif;
+    font-weight: 500;
+}
+
+
+.body1{
+    background-color: white ;
+    color: #785D4E;
+    
+}
+
+a{
+    text-decoration: none;
+
+}
+header{
+    position:absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 50px;
+    display: flex;
+    align-items: center;
+    background-color: white ; 
+}
+
+img{
+width: 200px;
+}
+
+
+.cabecalho{ 
+    font-size: 18px;
+    color: #845435;
+    font-weight: 600;
+    margin-left: 40px;
+    text-decoration: none;
+    position: right;
+    text-align: right;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.cabecalho:hover{
+color: #B27359;
+ }
+
+
+.logo{
+    margin-right: 150px;
+}
+
+.icon-user{
+    width: 40px;
+    margin-left: 150px;
+}
+
+.icon-texto{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.icon-texto span{
+    color: #B27359;
+  }
+
+
+
+
+
+
+.imagem_inicial{
+    text-align: center;
+}
+
+.imagem_inicio{
+   width:95%;
+}
+
+
+.oqmove{
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+}
+
+.oqmove span{
+    color: #B27359;
+}
+
+.texto1{
+    text-align: center;
+    color: #785D4E;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 23px;
+}
+
+.fotos2{
+text-align: center;
+}
+
+.dados{
+    width: 20%;
+}
+
+.dados:hover{
+    transform: translateY(-7px);
+    transition: all ease-in 0.3s;
+}
+
+
+.texto1{
+   width: 90%;
+   padding-left: 200px;
+   padding-right: 100px;
+   text-align: center;
+   color: #5a3527;
+
+}
+
+
+.sobre{
+    text-align: center;
+}
+.img_sobrenos{
+width: 90%;
+}
+
+
+
+
+
+
+
+
+
+
+
+.rodape{
+    padding: 20px;
+     border-top: 0.4px solid #5A3527;
+     text-align: center;
+     width: 100%;
+     background-color: white;
+     display: flex;
+     justify-content: space-around;
+     padding-right: 50px;
+   }
+   
+.rodape-infos{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    color: #845435;
+}
+
+.suporte{
+    width: 20%;
+    height: 20%;
+}
+
+.cor{
+    color:#845435;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.cor:hover{
+    color: #B27359;
+}
+
+.rodape1{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+}

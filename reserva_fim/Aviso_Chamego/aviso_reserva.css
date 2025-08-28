@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-family:'Montserrat', sans-serif;
+    font-weight: 500;
+    
+}
+
+.body1{
+    background-color:white ;
+    color: #785D4E;
+    
+}
+
+a{
+    text-decoration: none;
+
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white ;
+    
+}
+
+img{
+width: 200px;
+}
+
+
+.menu a{ 
+    font-size: 18px;
+    color: #785D4E;
+    font-weight: 600;
+    margin-left: 40px;
+    text-decoration: none;
+    position: right;
+    text-align: right;
+    
+}
+
+
+
+.info1{
+    color: #5a3527;
+    text-align: center;
+}
+
+
+.img1{
+    width: 80%;
+   display: block;
+   margin: auto;
+}
+
+.img2{
+    width: 100%;
+   display: block;
+   margin: auto;
+}
+
+.h1_h1{
+    color: #bd6f4c;
+    text-align: center;
+}
+
+.h3_h3{
+    color: #845435;
+    text-align: center;
+}
+
+
+.btn{
+text-align: center;
+}
+
+.link{
+   display: block;
+   margin: auto;
+}
+
+
+
+.rodape{
+    padding: 32px;
+    border-top: 0.4px solid #B27359;
+    text-align: center;
+    width: 100%;
+    background-color: white;
+     
+  }
+  
+  .ul1{
+      color: #B27359;
+  }
+  
+  .ul2{
+      color: #785D4E;
+  }
+
